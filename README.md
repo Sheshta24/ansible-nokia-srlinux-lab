@@ -32,7 +32,7 @@ will manage them over the SR Linux **JSON-RPC API**.
 | Stage | What | Status |
 |---|---|---|
 | 1 | Build the lab: 2 SR Linux routers + 1 link with containerlab | ✅ Done |
-| 2 | Ansible inventory: describe the managed nodes and how to connect (`httpapi`) | 🔄 In progress |
+| 2 | Ansible inventory: describe the managed nodes and how to connect (`httpapi`) | ⏳ Planned |
 | 3 | First playbook: read-only facts (software version) | ⏳ Planned |
 | 4 | Configuration playbook: interfaces + eBGP from inventory variables, dry run, idempotency | ⏳ Planned |
 | 5 | Health-check playbook: fail if a BGP session is not `established` | ⏳ Planned |
