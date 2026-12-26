@@ -14,8 +14,6 @@ and health-checked by code.
             │   srl1    │e1-1 ─────── e1-1│   srl2    │   <- virtual cable (data plane)
             │ SR Linux  │                 │ SR Linux  │
             └───────────┘                 └───────────┘
-       planned: AS65001                planned: AS65002
-             192.168.12.1/30 ── eBGP ── 192.168.12.2/30
 ```
 
 ## Design goals
@@ -25,15 +23,6 @@ and health-checked by code.
   free to run as a container image.
 - **SRE habits:** read-only discovery before change, dry runs (`--check --diff`), idempotent
   config pushes, and automated post-change health checks.
-
-## Roadmap
-| Stage | What | Status |
-|---|---|---|
-| 1 | Build the lab: 2 SR Linux routers + 1 link with containerlab | ✅ Done |
-| 2 | Ansible inventory: describe the managed nodes and how to connect (`httpapi`) | ⏳ Planned |
-| 3 | First playbook: read-only facts (software version) | ⏳ Planned |
-| 4 | Configuration playbook: interfaces + eBGP from inventory variables, dry run, idempotency | ⏳ Planned |
-| 5 | Health-check playbook: fail if a BGP session is not `established` | ⏳ Planned |
 
 ## Architecture
 | Role | Component |
